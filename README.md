@@ -1,6 +1,8 @@
-[![长安，亦长乐 · 原创小说书库](./changan.webp)](https://mknecar.github.io/changan/)
+[![长安，亦长乐 · 个人 RP 与 AI 共创小说](./changan.webp?v=2)](https://mknecar.github.io/changan/)
 
-我把自己写的长篇和短篇收在了 **[长安，亦长乐](https://mknecar.github.io/changan/)**。首批收录 15 部作品，共 64 卷、1,146 章。
+我把和 AI 玩角色扮演（RP）时攒下的故事，收进了 **[长安，亦长乐](https://mknecar.github.io/changan/)**。首批收录 15 部作品，共 64 卷、1,146 章。
+
+> **创作说明**　我扮演角色、做选择，AI 根据互动生成正文。这里分享的是整理成章的小说，不主张所有设定都由我首创。
 
 想试读的话，可以从这三本开始。
 
