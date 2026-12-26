@@ -1,1 +1,1 @@
-[长安，亦长乐](https://mknecar.github.io/changan/) · 个人 RP 故事集（AI 生成正文）
+[长安，亦长乐](https://mknecar.github.io/changan/) · RP 小说（AI 生成）
