@@ -1,1 +1,1 @@
-[长安，亦长乐](https://mknecar.github.io/changan/) · RP 小说（AI 生成）
+[AIGC 小说，随便翻翻，图个乐](https://mknecar.github.io/changan/)
