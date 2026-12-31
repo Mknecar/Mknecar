@@ -5,6 +5,7 @@
 
 照这个规律，教务处是不是也该多开几个班了？ :)
 
+我把网课开到 3.5 倍速，手没跟上，截图就交给[课页](https://github.com/Mknecar/KeYe)了。<br>
 用[知海](https://github.com/Mknecar/obsidian-zhihai)记课堂笔记 · 也给[本地模型](https://github.com/Mknecar/local-model-bench)发张卷子
 
 给 [Codex](https://github.com/Mknecar/codex-dreamskin) 和 [Antigravity](https://github.com/Mknecar/antigravity-dreamskin) 换张壁纸 · [给 Agent 记个账](https://github.com/Mknecar/llm-budget-guard)
